@@ -1,0 +1,23 @@
+{
+	"slug": "example-claim-slug",
+	"headline": "Did Example Person Really Do Example Thing?",
+	"subheader": "We looked into the origins of the viral claim.",
+	"author": "Jordan Lies",
+	"authorBio": "Jordan Lies is a Senior Reporter who has been with Snopees since 2016.",
+	"publishDate": "2026-12-23",
+	"rating": "Correct Attribution",
+	"mainImage": "./path/to/main-image.jpg",
+	"mainImageCaption": "Image courtesy of Example Source",
+	"previewImage": "./path/to/social-unfurl-image.jpg",
+	"claim": "Example Person once said, \"Something memorable.\"",
+	"body": [
+		"First paragraph of the explanation after the claim box.",
+		"Second paragraph. You can also include inline HTML like <a href=\"https://example.com\">a link</a> or <em>italics</em> if a string starts with an HTML tag like <p>...</p>."
+	],
+	"sources": [
+		"Example Source. 23 Dec. 2026, https://example.com/article.",
+		"<p><em>Optional HTML Source Title.</em> https://example.com/source.</p>"
+	],
+	"tags": ["Example Topic", "Example Person"],
+	"category": "Fact Check"
+}

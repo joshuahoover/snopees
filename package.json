@@ -3,6 +3,7 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
+		"new-page": "node scripts/new-page.mjs",
 		"deploy": "cf deploy ./public",
 		"deploy:dry-run": "cf deploy ./public --dry-run",
 		"preview": "cf previews deploy ./public"
