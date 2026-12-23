@@ -21,13 +21,13 @@ Answer the prompts (slug, headline, subheader, author, publish date, rating, mai
    npm run new-page -- pages/<your-slug>.json
    ```
    Useful flags: `--dry-run` (preview without writing), `--overwrite` (update an existing page).
-3. Publish:
+3. Publish (pushing to `main` triggers GitHub Actions to deploy automatically):
    ```bash
-   npm run deploy
    git add public/<your-slug>.html public/images/<your-slug> pages/<your-slug>.json
    git commit -m "Add <your-slug>"
    git push origin main
    ```
+   To deploy manually from your machine instead, run `npm run deploy`.
 
 ## Option 3: Prompt for an AI assistant
 
