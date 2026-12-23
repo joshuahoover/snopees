@@ -1,0 +1,13 @@
+{
+	"name": "snopees",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"deploy": "cf deploy ./public",
+		"deploy:dry-run": "cf deploy ./public --dry-run",
+		"preview": "cf previews deploy ./public"
+	},
+	"devDependencies": {
+		"cf": "^1.4.0"
+	}
+}
