@@ -17,6 +17,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Build pages from JSON
+        run: |
+          for f in pages/*.json; do
+            [ -e "$f" ] || continue
+            [ "$(basename "$f")" = "template.json" ] && continue
+            npm run new-page -- "$f" --overwrite
+          done
       - run: npx cf deploy ./public --dry-run
       - if: github.event_name == 'push'
         run: npx cf deploy ./public
